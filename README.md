@@ -71,7 +71,7 @@ pothole_detection_project/
     git clone https://github.com/your-username/pothole-detection-project.git
     cd pothole-detection-project
 
-### 1️⃣ Clone the Repository
+### 2️⃣ Create Virtual Environment
 
     python -m venv .venv
     .venv\Scripts\activate   # Windows
